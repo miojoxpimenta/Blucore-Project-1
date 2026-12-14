@@ -21,10 +21,12 @@
                 <main style="padding-top: 100px; text-align: center; color: black;"></main>
              </nav>
            </header>
-           <main id="Início" class="layout-principal">
+           <main id="início" class="layout-principal">
             <!--Lado esquerdo : Caixa de Criação de Conta-->
              <section class="coluna-esquerda">
-                <h2>Criar Conta</h2>
+                
+                <div class="signup-box">
+                    <h2>Criar Conta</h2>
                  <form id="form-cadastro">
                     <div class="input-group">
                         <label for="nome">Nome:</label>
@@ -37,18 +39,20 @@
                     </div>
                     <div class="input-group">
                       <label for="senha">Senha:</label>
-                      <input type="password" id="password" placeholder="Digite sua senha" required>
+                      <input type="password" id="senha" placeholder="Digite sua senha" required>
                     </div>
                     <div class="input-group">
-                        <label for="alcunha">Alcunha</label>
+                        <label for="alcunha">Alcunha:</label>
                         <input type="text" id="alcunha" placeholder="Dê-se uma Alcunha" required>
                     </div>
                     <div>
                         <button type="submit" class="btn-criar">Entrar</button>
                     </div>
                  </form>
+                </div>
              </section>
            </main>
+           <script src="scrip.js"></script>
         </body>
         </html>
   

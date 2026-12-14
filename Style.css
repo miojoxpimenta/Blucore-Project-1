@@ -51,3 +51,75 @@
     color: #0b132b;
     transform: translateY(-2px);
 }
+/* Posionamento da secção inicial */
+  .layout-principal {
+    padding: 130px 40px 40px;
+    display :flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 30px;
+
+}
+.coluna-esquerda{
+    width: 100%;
+    max-width: 340px;
+}
+/* Cartão arredondado do formlario*/
+ .signup-box {
+    background: #1c2541;
+    padding: 25px;
+    border-radius: 20px;
+    border: 2px solid #3a506b;
+    box-shadow: 0 10px 25px rgb(0 , 0, 0, 0.4);
+    width:100%;
+    color: #ffffff;
+    animation: flutuar 4s ease-in-out infinite;
+
+}
+@keyframes flutuar {
+    0%, 100% {
+        transform: translateY(0px);
+    }
+    50%{
+        transform: translateY(-8px);
+    }
+}
+.signup-box h2 {
+    color: #5bc0be;
+    margin-bottom: 20px;
+    font-size: 22px;
+}
+/* Cada linha de Label + input kk */
+.input-group {
+    margin-bottom: 15px;
+    display: flex;
+    flex-direction: column;
+    /*aqui fiquei confusa , sla credo*/
+}
+.input-group input {
+    padding: 12px;
+    border-radius: 12px;
+    border: 1px solid #3a506b;
+    background-color: #0b132b;
+    color:#ffffff;
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+/*Acendeer a borda em azul Claro quando tu clicas para escrever*/
+.input-group input :focus {
+    border-color: #5bc0be;
+}
+/* Botão Entrar no Site, Opcional */
+.btn-criar {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 25px;
+    background-color: #5bc0be;
+
+}
+.btn-criar :hover {
+    background-color: #6fffe9;
+    transform: translateY(-2px);
+}
